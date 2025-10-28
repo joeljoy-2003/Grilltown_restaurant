@@ -1,0 +1,150 @@
+* {
+    font-family: "Noto Sans", sans-serif;
+
+}
+
+#main {
+    background-image: url(https://roastownglobal.com/images/1920x1080_slide4.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center
+}
+
+.container-fluid {
+    background-color: rgb(249, 245, 245);
+    margin-top: 0%;
+    padding-top: 0%;
+}
+
+#welcome {
+    margin-top: 10%;
+    padding-left: 5%;
+    color: white;
+}
+
+#intro h1 {
+    font-weight: 700;
+    text-align: justify;
+    font-size: 75px;
+
+}
+
+#intro h2 {
+    font-weight: 700;
+    text-align: justify;
+    font-size: 60px;
+}
+
+#intro h4 {
+    margin-top: 8%;
+    color: black;
+    font-weight: bold;
+}
+
+#about {
+    background-image: url(https://www.shutterstock.com/image-vector/abstract-white-background-modern-design-600nw-2478912715.jpg);
+    background-size: cover;
+    margin-top: 0%;
+    height: 52%;
+    padding-bottom: 0%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+#about img {
+    height: 350px;
+    width: 100%;
+
+}
+
+#about p {
+    font-weight: 700;
+
+}
+
+#us {
+    border-radius: 5%;
+}
+
+#menu{
+    background-color: grey;
+}
+
+.card:hover {
+    transition: transform 0.2s ease-in;
+    transform: scale(1.1);
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.carousel-inner h5{
+    font-size: 50px;
+    font-weight: 900;
+}
+.gallery h1{
+    font-weight: 700;
+}
+#imgs:hover{
+    transition: transform 0.2s ease-in;
+    transform: scale(1);
+}
+#contact{
+    background-color:black
+}
+#contact{
+    color: white;
+}
+#info{
+    border-radius: 5px;
+    border-color: red;
+  max-width: 800px;
+  margin: auto;
+  flex-direction: column;
+}
+#cnfrm {
+  background: #ce1e1e;
+  color: rgb(225, 222, 222);
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+#cnfrm:hover{
+    background-color:  rgb(225, 222, 222);
+    color: #ce1e1e;
+}
+
+#order{
+    background-color: grey;
+}
+#order h1{
+    color:rgb(10, 10, 10)
+}
+#menu{
+    background-color: rgba(102, 223, 247, 0.453);
+}
+#foot p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+}
+#now:hover{
+    background-color:gold;
+}
+#head:hover{
+    text-decoration: underline;
+    color: gold;
+}
+#more{
+    background-color: rgba(255, 217, 0, 0.558);
+    border-radius: 10px;
+    color: white;
+}
+#more:hover{
+    background-color:darkgrey;
+    
+}
+
+
+
